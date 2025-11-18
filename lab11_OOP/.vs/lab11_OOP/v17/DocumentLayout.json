@@ -1,0 +1,194 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\vozny\\source\\repos\\lab11_OOP\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1F4B3377-6856-4825-BF6F-341482E3A300}|lab11_OOP\\lab11_OOP.vcxproj|C:\\Users\\vozny\\source\\repos\\lab11_OOP\\lab11_OOP\\lab11_OOP.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{1F4B3377-6856-4825-BF6F-341482E3A300}|lab11_OOP\\lab11_OOP.vcxproj|solutionrelative:lab11_OOP\\lab11_OOP.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F4B3377-6856-4825-BF6F-341482E3A300}|lab11_OOP\\lab11_OOP.vcxproj|C:\\Users\\vozny\\source\\repos\\lab11_OOP\\lab11_OOP\\Sphere.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{1F4B3377-6856-4825-BF6F-341482E3A300}|lab11_OOP\\lab11_OOP.vcxproj|solutionrelative:lab11_OOP\\Sphere.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F4B3377-6856-4825-BF6F-341482E3A300}|lab11_OOP\\lab11_OOP.vcxproj|C:\\Users\\vozny\\source\\repos\\lab11_OOP\\lab11_OOP\\Sphere.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{1F4B3377-6856-4825-BF6F-341482E3A300}|lab11_OOP\\lab11_OOP.vcxproj|solutionrelative:lab11_OOP\\Sphere.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F4B3377-6856-4825-BF6F-341482E3A300}|lab11_OOP\\lab11_OOP.vcxproj|C:\\Users\\vozny\\source\\repos\\lab11_OOP\\lab11_OOP\\Tetrahedron.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{1F4B3377-6856-4825-BF6F-341482E3A300}|lab11_OOP\\lab11_OOP.vcxproj|solutionrelative:lab11_OOP\\Tetrahedron.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F4B3377-6856-4825-BF6F-341482E3A300}|lab11_OOP\\lab11_OOP.vcxproj|C:\\Users\\vozny\\source\\repos\\lab11_OOP\\lab11_OOP\\Tetrahedron.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{1F4B3377-6856-4825-BF6F-341482E3A300}|lab11_OOP\\lab11_OOP.vcxproj|solutionrelative:lab11_OOP\\Tetrahedron.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F4B3377-6856-4825-BF6F-341482E3A300}|lab11_OOP\\lab11_OOP.vcxproj|C:\\Users\\vozny\\source\\repos\\lab11_OOP\\lab11_OOP\\Pyramid.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{1F4B3377-6856-4825-BF6F-341482E3A300}|lab11_OOP\\lab11_OOP.vcxproj|solutionrelative:lab11_OOP\\Pyramid.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F4B3377-6856-4825-BF6F-341482E3A300}|lab11_OOP\\lab11_OOP.vcxproj|C:\\Users\\vozny\\source\\repos\\lab11_OOP\\lab11_OOP\\Pyramid.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{1F4B3377-6856-4825-BF6F-341482E3A300}|lab11_OOP\\lab11_OOP.vcxproj|solutionrelative:lab11_OOP\\Pyramid.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F4B3377-6856-4825-BF6F-341482E3A300}|lab11_OOP\\lab11_OOP.vcxproj|C:\\Users\\vozny\\source\\repos\\lab11_OOP\\lab11_OOP\\Parallelepiped.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{1F4B3377-6856-4825-BF6F-341482E3A300}|lab11_OOP\\lab11_OOP.vcxproj|solutionrelative:lab11_OOP\\Parallelepiped.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F4B3377-6856-4825-BF6F-341482E3A300}|lab11_OOP\\lab11_OOP.vcxproj|C:\\Users\\vozny\\source\\repos\\lab11_OOP\\lab11_OOP\\Parallelepiped.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{1F4B3377-6856-4825-BF6F-341482E3A300}|lab11_OOP\\lab11_OOP.vcxproj|solutionrelative:lab11_OOP\\Parallelepiped.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F4B3377-6856-4825-BF6F-341482E3A300}|lab11_OOP\\lab11_OOP.vcxproj|C:\\Users\\vozny\\source\\repos\\lab11_OOP\\lab11_OOP\\IVolume.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{1F4B3377-6856-4825-BF6F-341482E3A300}|lab11_OOP\\lab11_OOP.vcxproj|solutionrelative:lab11_OOP\\IVolume.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 10,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Sphere.cpp",
+              "DocumentMoniker": "C:\\Users\\vozny\\source\\repos\\lab11_OOP\\lab11_OOP\\Sphere.cpp",
+              "RelativeDocumentMoniker": "lab11_OOP\\Sphere.cpp",
+              "ToolTip": "C:\\Users\\vozny\\source\\repos\\lab11_OOP\\lab11_OOP\\Sphere.cpp",
+              "RelativeToolTip": "lab11_OOP\\Sphere.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-18T16:19:56.606Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Sphere.h",
+              "DocumentMoniker": "C:\\Users\\vozny\\source\\repos\\lab11_OOP\\lab11_OOP\\Sphere.h",
+              "RelativeDocumentMoniker": "lab11_OOP\\Sphere.h",
+              "ToolTip": "C:\\Users\\vozny\\source\\repos\\lab11_OOP\\lab11_OOP\\Sphere.h",
+              "RelativeToolTip": "lab11_OOP\\Sphere.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-11-18T16:19:33.837Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Tetrahedron.cpp",
+              "DocumentMoniker": "C:\\Users\\vozny\\source\\repos\\lab11_OOP\\lab11_OOP\\Tetrahedron.cpp",
+              "RelativeDocumentMoniker": "lab11_OOP\\Tetrahedron.cpp",
+              "ToolTip": "C:\\Users\\vozny\\source\\repos\\lab11_OOP\\lab11_OOP\\Tetrahedron.cpp",
+              "RelativeToolTip": "lab11_OOP\\Tetrahedron.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-18T16:19:05.936Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Tetrahedron.h",
+              "DocumentMoniker": "C:\\Users\\vozny\\source\\repos\\lab11_OOP\\lab11_OOP\\Tetrahedron.h",
+              "RelativeDocumentMoniker": "lab11_OOP\\Tetrahedron.h",
+              "ToolTip": "C:\\Users\\vozny\\source\\repos\\lab11_OOP\\lab11_OOP\\Tetrahedron.h",
+              "RelativeToolTip": "lab11_OOP\\Tetrahedron.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-11-18T16:18:49.809Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Pyramid.cpp",
+              "DocumentMoniker": "C:\\Users\\vozny\\source\\repos\\lab11_OOP\\lab11_OOP\\Pyramid.cpp",
+              "RelativeDocumentMoniker": "lab11_OOP\\Pyramid.cpp",
+              "ToolTip": "C:\\Users\\vozny\\source\\repos\\lab11_OOP\\lab11_OOP\\Pyramid.cpp",
+              "RelativeToolTip": "lab11_OOP\\Pyramid.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-18T16:18:39.083Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Pyramid.h",
+              "DocumentMoniker": "C:\\Users\\vozny\\source\\repos\\lab11_OOP\\lab11_OOP\\Pyramid.h",
+              "RelativeDocumentMoniker": "lab11_OOP\\Pyramid.h",
+              "ToolTip": "C:\\Users\\vozny\\source\\repos\\lab11_OOP\\lab11_OOP\\Pyramid.h",
+              "RelativeToolTip": "lab11_OOP\\Pyramid.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-11-18T16:18:17.16Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Parallelepiped.cpp",
+              "DocumentMoniker": "C:\\Users\\vozny\\source\\repos\\lab11_OOP\\lab11_OOP\\Parallelepiped.cpp",
+              "RelativeDocumentMoniker": "lab11_OOP\\Parallelepiped.cpp",
+              "ToolTip": "C:\\Users\\vozny\\source\\repos\\lab11_OOP\\lab11_OOP\\Parallelepiped.cpp",
+              "RelativeToolTip": "lab11_OOP\\Parallelepiped.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-18T16:17:59.227Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Parallelepiped.h",
+              "DocumentMoniker": "C:\\Users\\vozny\\source\\repos\\lab11_OOP\\lab11_OOP\\Parallelepiped.h",
+              "RelativeDocumentMoniker": "lab11_OOP\\Parallelepiped.h",
+              "ToolTip": "C:\\Users\\vozny\\source\\repos\\lab11_OOP\\lab11_OOP\\Parallelepiped.h",
+              "RelativeToolTip": "lab11_OOP\\Parallelepiped.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-11-18T16:17:39.785Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IVolume.h",
+              "DocumentMoniker": "C:\\Users\\vozny\\source\\repos\\lab11_OOP\\lab11_OOP\\IVolume.h",
+              "RelativeDocumentMoniker": "lab11_OOP\\IVolume.h",
+              "ToolTip": "C:\\Users\\vozny\\source\\repos\\lab11_OOP\\lab11_OOP\\IVolume.h",
+              "RelativeToolTip": "lab11_OOP\\IVolume.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-11-18T16:17:14.699Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "lab11_OOP.cpp",
+              "DocumentMoniker": "C:\\Users\\vozny\\source\\repos\\lab11_OOP\\lab11_OOP\\lab11_OOP.cpp",
+              "RelativeDocumentMoniker": "lab11_OOP\\lab11_OOP.cpp",
+              "ToolTip": "C:\\Users\\vozny\\source\\repos\\lab11_OOP\\lab11_OOP\\lab11_OOP.cpp",
+              "RelativeToolTip": "lab11_OOP\\lab11_OOP.cpp",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAuwB8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-18T16:16:46.799Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

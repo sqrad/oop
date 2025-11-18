@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\vozny\\source\\repos\\lab14_1_OOP\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B5C3E5E5-E0D0-4EC8-99F3-5294184FF0E5}|lab14_1_OOP\\lab14_1_OOP.vcxproj|C:\\Users\\vozny\\source\\repos\\lab14_1_OOP\\lab14_1_OOP\\lab14_1_OOP.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B5C3E5E5-E0D0-4EC8-99F3-5294184FF0E5}|lab14_1_OOP\\lab14_1_OOP.vcxproj|solutionrelative:lab14_1_OOP\\lab14_1_OOP.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "lab14_1_OOP.cpp",
+              "DocumentMoniker": "C:\\Users\\vozny\\source\\repos\\lab14_1_OOP\\lab14_1_OOP\\lab14_1_OOP.cpp",
+              "RelativeDocumentMoniker": "lab14_1_OOP\\lab14_1_OOP.cpp",
+              "ToolTip": "C:\\Users\\vozny\\source\\repos\\lab14_1_OOP\\lab14_1_OOP\\lab14_1_OOP.cpp",
+              "RelativeToolTip": "lab14_1_OOP\\lab14_1_OOP.cpp",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAuwEcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-18T17:22:30.926Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

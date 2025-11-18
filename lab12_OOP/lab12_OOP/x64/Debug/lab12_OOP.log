@@ -1,0 +1,17 @@
+﻿  lab12_OOP.cpp
+C:\Users\vozny\source\repos\lab12_OOP\lab12_OOP\lab12_OOP.cpp(48,17): warning C4297: 'SolveQuadratic2': function assumed not to throw an exception but does
+      C:\Users\vozny\source\repos\lab12_OOP\lab12_OOP\lab12_OOP.cpp(48,17):
+      __declspec(nothrow), throw(), noexcept(true), or noexcept was specified on the function
+  
+C:\Users\vozny\source\repos\lab12_OOP\lab12_OOP\lab12_OOP.cpp(51,27): warning C4297: 'SolveQuadratic2': function assumed not to throw an exception but does
+      C:\Users\vozny\source\repos\lab12_OOP\lab12_OOP\lab12_OOP.cpp(51,27):
+      __declspec(nothrow), throw(), noexcept(true), or noexcept was specified on the function
+  
+C:\Users\vozny\source\repos\lab12_OOP\lab12_OOP\lab12_OOP.cpp(60,52): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+C:\Users\vozny\source\repos\lab12_OOP\lab12_OOP\lab12_OOP.cpp(73,52): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+C:\Users\vozny\source\repos\lab12_OOP\lab12_OOP\lab12_OOP.cpp(86,52): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+C:\Users\vozny\source\repos\lab12_OOP\lab12_OOP\lab12_OOP.cpp(99,52): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+C:\Users\vozny\source\repos\lab12_OOP\lab12_OOP\lab12_OOP.cpp(123,29): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+C:\Users\vozny\source\repos\lab12_OOP\lab12_OOP\lab12_OOP.cpp(127,33): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+C:\Users\vozny\source\repos\lab12_OOP\lab12_OOP\lab12_OOP.cpp(131,31): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  lab12_OOP.vcxproj -> C:\Users\vozny\source\repos\lab12_OOP\x64\Debug\lab12_OOP.exe
